@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    margin-top: 15px;
+    font-size: 23px;
+}
+
+/* CLASS */
+
+.header {
+    width: 100%;
+    height: 50px;
+    margin: 0;
+    background-color: #dddddd;
+    border: 0px;
+    display: flex;
+    alignment-baseline: central;
+    box-shadow: 0px 5px 5px gray;
+}
+
+.artCon {
+    display: flex;
+    gap: 30px;
+    margin-top: 66px;
+}
+
+.footer {
+    text-align: center;
+    width: 100%;
+    height: 500px;
+    margin: 0;
+    margin-top: 100px;
+    background-color: #dddddd;
+    border: 0px;
+    box-shadow: 0px -5px 5px gray;
+}
+
+.alp {
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+.bet {
+    width: 444px;
+    height: 300px;
+    background-color: #dadada;
+    padding: 5px;
+    margin-top: 30px;
+    margin-left: 30px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px gray;
+}
+
+.bet h2 {
+    margin: 0px;
+}
+
+.gam {
+    font-size: 10px;
+}
+
+/* harvest */
+
+.del {
+    width: 777px;
+    height: 300px;
+    background-color: #dadada;
+    padding: 5px;
+    margin: 30px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px gray;
+}
+
+.eta {
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-top: 5px;
+}
